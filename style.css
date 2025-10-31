@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.name-sec {
+    border: solid;
+    height: 400px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    position: absolute;
+    top: 20%;
+    left: 27%;
+}
+
+.sec-1 {
+    padding: 10px;
+    border: solid;
+    height: 435px;
+    width: 620px;
+    position: absolute;
+    top: 20%;
+    left: 27%;
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    grid-template-rows:  190px 120px 80px;
+    grid-template-areas: "header header header"
+
+        "opt1 opt2 opt3";
+    column-gap: 74px;
+    row-gap: 10px;
+}
+
+.header1 {
+    grid-area: header;
+}
+
+.opt11 {
+
+    border: solid;
+    grid-area: opt1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.opt12 {
+    border: solid;
+    grid-area: opt2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.opt13 {
+    border: solid;
+    grid-area: opt3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.previous{
+    border: solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 1/2;
+    grid-row: 3/4;
+
+}
+
+.next {
+    border: solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 3/4;
+    grid-row: 3/4;
+}
